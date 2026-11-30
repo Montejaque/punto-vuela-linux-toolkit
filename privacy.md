@@ -51,6 +51,8 @@ En el funcionamiento técnico intervienen:
 
 Estos proveedores pueden tratar datos técnicos y de comunicación necesarios para prestar sus servicios, conforme a sus condiciones y a los acuerdos aplicables con el responsable del tratamiento.
 
+Además, cuando se muestran iconos o capturas del catálogo, la aplicación realiza solicitudes HTTPS a los servidores de origen de esas imágenes. Esos servidores pueden recibir datos técnicos de la conexión, como la dirección IP y las cabeceras de la petición. Estas solicitudes de imágenes no incluyen el contenido de las propuestas del formulario.
+
 La aplicación y el servicio de envío no mantienen una base de datos propia de propuestas ni un sistema de expedientes. El contenido se entrega al buzón central y puede permanecer en los buzones de correo del destinatario y del remitente. El servicio puede utilizar contadores temporales y registros técnicos limitados para seguridad, prevención de abusos y funcionamiento; estos datos no constituyen un archivo de propuestas.
 
 Las credenciales técnicas de Google utilizadas para el envío se guardan como secretos en el entorno de Cloudflare. No se incluyen en la aplicación de escritorio ni se solicitan a los AIL.
@@ -69,7 +71,7 @@ Las personas cuyos datos personales se incluyan en una propuesta podrán ejercer
 
 Para ejercerlos, pueden contactar con el Delegado de Protección de Datos en **delegadoprotecciondatos.cfr@puntosvuela.es** o utilizar los canales indicados en la política oficial del Consorcio: [Privacidad y Protección de Datos del CPV](https://consorciopuntosvuela.es/politica-de-proteccion-de-datos/).
 
-También se puede presentar una reclamación ante la Agencia Española de Protección de Datos: https://www.aepd.es/
+También se puede presentar una reclamación ante la [Agencia Española de Protección de Datos](https://www.aepd.es/).
 
 ## 8. Seguridad
 
