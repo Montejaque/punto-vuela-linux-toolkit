@@ -68,7 +68,7 @@ En las versiones empaquetadas, Toolkit consulta GitHub Releases unos 5 segundos 
 
 ## CI y publicación
 
-- **AppImage:** los pushes a `rewrite/electron-desktop` que cambien `desktop-electron/**` o el workflow `.github/workflows/electron-prototype.yml` ejecutan typecheck, build, empaquetado AppImage y smoke test, y publican una pre-release `prueba-N`. Los pushes que solo cambien documentación no disparan este workflow. Los tags `v*` publican releases estables.
+- **AppImage:** los pushes a `rewrite/electron-desktop` que cambien `desktop-electron/**` o el workflow `.github/workflows/electron-prototype.yml` ejecutan typecheck, build, empaquetado AppImage y smoke test, y publican una pre-release `prueba-N`. Los cambios exclusivamente documentales fuera de `desktop-electron/**` no disparan este workflow; la documentación integrada bajo `desktop-electron/src/content/**` sí lo activa y puede generar `prueba-N`. También se puede ejecutar manualmente (`workflow_dispatch`). Los tags `v*` publican releases estables.
 - **Guía web:** los cambios de la aplicación renderer, `docs-site/**`, `docs/GUIA-DE-AYUDA.md`, `guia.html`, las páginas legales HTML y los workflows de Pages activan la publicación. CI genera las 11 capturas, valida sus archivos PNG y los enlaces de imagen antes de desplegar. El fallback es manual (`workflow_dispatch`) y también exige las 11 capturas; no crea placeholders.
 
 
