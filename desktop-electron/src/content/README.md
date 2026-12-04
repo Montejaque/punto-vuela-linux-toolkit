@@ -38,10 +38,10 @@ Objetivo Linux x86_64, con atención a Ubuntu 20.04 y posteriores. Las AppImages
 
 ## Desarrollo
 
-Requisitos: Node.js/npm compatibles con Electron 43.
+Requisitos: Node.js/npm compatibles con Electron 43. Como la rama no incluye `package-lock.json`, utiliza `npm install` (no `npm ci`) para instalar las dependencias.
 
 ```bash
-npm ci
+npm install
 npm run dev
 ```
 
